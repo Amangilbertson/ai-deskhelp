@@ -1,5 +1,7 @@
 # AI HelpDesk
 
+**[Live demo](https://ai-deskhelp.amanmahammed06.workers.dev/)**
+
 En fullstack-prototype for kunnskapsbasert kundeservice på norsk. Assistenten kombinerer et HTTP/JSON-API, en fiktiv kunnskapsbase og Cloudflare Workers AI for å formulere relevante svar. Prosjektet er utviklet med AI-assistanse.
 
 ## Funksjoner
@@ -56,7 +58,7 @@ npm test
 npm run dev
 ```
 
-De automatiserte API-testene bruker en simulert AI-binding. De dekker blant annet validering, kildegrunnlag, manglende treff, rate limiting og kvotefeil. Ekte AI-inferens krever en aktiv Cloudflare AI-binding.
+De automatiserte API-testene bruker en simulert AI-binding. De dekker blant annet validering, kildegrunnlag, manglende treff, rate limiting og kvotefeil. Ekte AI-inferens krever en aktiv Cloudflare AI-binding. En manuell live-test av leveringsspørsmål ga HTTP 200, et kildebasert AI-svar og en JSON-response.
 
 ## Publisering
 

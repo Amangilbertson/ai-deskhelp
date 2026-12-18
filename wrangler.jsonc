@@ -1,0 +1,12 @@
+{
+  "name": "ai-helpdesk",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "VISITOR_LIMIT", "namespace_id": "182612", "simple": { "limit": 4, "period": 60 } },
+    { "name": "DEMO_LIMIT", "namespace_id": "182613", "simple": { "limit": 12, "period": 60 } }
+  ]
+}

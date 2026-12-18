@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI HelpDesk, en porteføljeprototype for kildebasert kundeservice.">
+<title>AI HelpDesk – Nordlys Teknologi</title>
+<link rel="stylesheet" href="./styles.css"><script src="./app.js" defer></script>
+</head>
+<body>
+<header><div class="shell header-inner"><a class="brand" href="./"><span class="mark">H</span><span>HelpDesk<span class="brand-ai">AI</span></span></a><div class="header-right"><span class="demo-label">Porteføljeprosjekt</span><span class="health" id="health"><i></i>Sjekker API</span></div></div></header>
+<main class="shell">
+<section class="intro"><p class="eyebrow">KUNDESERVICE / DEMOMILJØ</p><h1>Gode svar begynner med<br class="desktop"> riktig informasjon.</h1><p>En AI-assistent som finner relevante artikler og formulerer svar basert på en avgrenset kunnskapsbase.</p></section>
+<div class="workspace">
+<section class="card chat">
+  <div class="card-head"><div class="bot-mark">H</div><div><h2>Nordlys AI-assistent</h2><p>Fiktivt teknologiselskap</p></div><button type="button" class="text-button" id="reset">Nullstill</button></div>
+  <div class="conversation" id="conversation" aria-live="polite"><article class="bubble assistant"><span class="bubble-label">HELPDESK AI</span><p>Hei! Jeg kan hjelpe deg med levering, retur, betaling, konto og kontaktinformasjon. Hva lurer du på?</p></article></div>
+  <div class="composer">
+    <p class="small-label">Prøv et eksempel</p>
+    <div class="examples" id="examples">
+      <button data-question="Hvor lang tid tar leveringen?">Leveringstid</button><button data-question="Hvordan returnerer jeg en vare?">Retur av vare</button><button data-question="Jeg har glemt passordet mitt. Hva gjør jeg?">Glemt passord</button><button data-question="Kan jeg få en kvittering?">Kvittering</button>
+    </div>
+    <form id="ask-form"><label class="sr-only" for="question">Ditt spørsmål</label><textarea id="question" rows="2" maxlength="500" placeholder="Skriv et spørsmål til kundeservice ..." required></textarea><div class="form-bottom"><span id="counter">0/500</span><button class="send" type="submit" id="send">Send spørsmål <span aria-hidden="true">↑</span></button></div></form>
+    <p class="privacy">Kun fiktive testdata. Ikke skriv inn personopplysninger, passord eller betalingsinformasjon.</p><p class="status" id="status" role="status"></p>
+  </div>
+</section>
+<aside>
+<section class="card sources"><div class="side-title"><span class="mini-icon">≡</span><div><h2>Kunnskapsbase</h2><p>Artiklene assistenten kan bruke</p></div></div><div id="articles" class="article-list"><p>Henter artikler …</p></div></section>
+<section class="card trace"><div class="side-title"><span class="mini-icon">↔</span><div><h2>Slik behandles spørsmålet</h2><p>Følg API-flyten</p></div></div><ol><li><strong>Request</strong><span>POST /api/ask · JSON</span></li><li><strong>Kunnskapsbase</strong><span>Utvalg av relevante artikler</span></li><li><strong>Workers AI</strong><span>AI genererer et kildebasert svar</span></li><li><strong>Response</strong><span>Svar og kildegrunnlag i JSON</span></li></ol><div id="telemetry" class="telemetry"><span>API-status</span><strong>Ingen forespørsel sendt</strong></div><button type="button" id="view-json" class="json-button" disabled>Vis siste JSON-response</button><pre id="json" hidden></pre></section>
+</aside></div>
+<footer><span>AI HelpDesk · utviklet med AI-assistanse</span><span>Prototype, ikke faktisk kundeservice · AI kan gjøre feil</span></footer>
+</main>
+</body></html>

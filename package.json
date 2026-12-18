@@ -1,0 +1,8 @@
+{
+  "name": "ai-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.36.0" }
+}
